@@ -1,4 +1,4 @@
-```json
+```
 {'deck': [{'generators': 2,
            'market_cost': 14,
            'resource_cost': 1,
